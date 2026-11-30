@@ -15,7 +15,7 @@
 
 
 /* Defines */
-#define DEVICE_NAME "BLE_DEVICE"
+#define DEVICE_NAME CONFIG_APP_BLE_NAME
 
 #define ADVERTISE_DURATION 120000 // 2 min
 

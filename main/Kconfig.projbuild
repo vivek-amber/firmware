@@ -1,4 +1,4 @@
-menu APPLICATION REQUIRED DEFINES
+menu "APPLICATION REQUIRED DEFINES"
 
     config APP_BLE_NAME
         string "BLE_NAME"
@@ -18,6 +18,12 @@ menu APPLICATION REQUIRED DEFINES
         help
             Set the COMPANY ID for the application.        
 
+    config APP_OTA_VERSION_URI   
+        string "OTA_VERSION_URI"
+        default "OTA VERSION URI"
+        help
+            Set the OTA version url for the application. 
+   
     config APP_MQTT_URI   
         string "MQTT_URI"
         default "MQTT URI"
@@ -36,7 +42,7 @@ menu APPLICATION REQUIRED DEFINES
         help
             Set the MQTT PASSWORD for the application.  
             
-    config SERVER_PUBLIC_KEY
+    config APP_SERVER_PUBLIC_KEY
         string "SERVER PUBLIC KEY"
         default "00112233445566778899AABBCCDDEEFF"
         help

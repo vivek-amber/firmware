@@ -5,6 +5,6 @@
 /* Methods */
 void vDeviceManagerInit( void );
 
-#define modelId "amber_ac_v1"
+#define modelId CONFIG_APP_MODEL_ID
 
 #endif

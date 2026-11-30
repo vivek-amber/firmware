@@ -7,14 +7,14 @@
 
 /* Private variables */
 static const char *TAG = "MQTT_MANAGER";
-static const char *MQTT_URI = "wss://ready-industrial-milan-days.trycloudflare.com/mqtt";
-static const char *MQTT_USERNAME = "vivek";
-static const char *MQTT_PASSWORD = "12345678";
+static const char *MQTT_URI = CONFIG_APP_MQTT_URI;
+static const char *MQTT_USERNAME = CONFIG_APP_MQTT_USERNAME;
+static const char *MQTT_PASSWORD = CONFIG_APP_MQTT_PASSWORD;
 static esp_mqtt_client_handle_t mqtt_client = NULL;
 
 extern const uint8_t gts_root_r4_pem_start[] asm("_binary_gts_root_r4_pem_start");
 
-#define COMPANY_ID "amber03AABCA3456E1Z9"
+#define COMPANY_ID CONFIG_APP_COMPANY_ID
 
 /* Private func declarations*/
 static void vMqttEventHandler(void *handler_arg, esp_event_base_t event_base, int32_t event_id, void *event_data);

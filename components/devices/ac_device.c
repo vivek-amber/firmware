@@ -12,7 +12,7 @@ static size_t rx_len = 0;
 static pending_command_t pendingCmd;
 #define PENDING_COMMAND_TIMEOUT_MS 2000U // 2sec
 static TimerHandle_t xAcDeviceTimer = NULL;
-#define COMPANY_ID "amber03AABCA3456E1Z9"
+#define COMPANY_ID CONFIG_APP_COMPANY_ID //"amber03AABCA3456E1Z9"
 
 /* Private functions declarations */
 static void vProcessUartData(void);

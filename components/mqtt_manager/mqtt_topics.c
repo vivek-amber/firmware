@@ -14,7 +14,7 @@ static esp_mqtt_client_handle_t mqttClient;
 static void vMqttHeartBeatTimerCb(TimerHandle_t timer);
 static void vMqttHeartBeatTask(void *pvParameters);
 
-#define COMPANY_ID "amber03AABCA3456E1Z9"
+#define COMPANY_ID CONFIG_APP_COMPANY_ID
 #define HEART_BEAT_INTERVAL 5000 // 5 sec
 
 /* Private Function declaration */
